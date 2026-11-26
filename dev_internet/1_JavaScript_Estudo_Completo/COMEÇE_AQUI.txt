@@ -1,0 +1,52 @@
+==================================================
+  JAVASCRIPT - ESTUDO COMPLETO
+  Por onde começar
+==================================================
+
+Olá! Este projeto é um material de consulta e estudo para quem está
+começando em JavaScript. Cada pasta representa um tema, numerada na
+ordem recomendada de estudo. Dentro de cada pasta há arquivos .js
+comentados linha a linha, com exemplos práticos que você pode executar.
+
+COMO EXECUTAR OS ARQUIVOS
+--------------------------------------------------
+1. Instale o Node.js (https://nodejs.org) caso ainda não tenha.
+2. Abra o terminal na pasta do arquivo que quer rodar.
+3. Execute:
+
+       node nome-do-arquivo.js
+
+   Exemplo:
+
+       node 01-fundamentos/01-variaveis-e-tipos.js
+
+4. A pasta "09-javascript-no-navegador" é diferente: ela não roda com
+   node, e sim abrindo o arquivo index.html no seu navegador (dê
+   duplo clique nele ou arraste para o Chrome/Firefox/Edge).
+
+ORDEM DE ESTUDO SUGERIDA
+--------------------------------------------------
+01-fundamentos            -> variáveis, tipos de dados, operadores
+02-controle-de-fluxo      -> if/else, switch, loops (for, while)
+03-funcoes                -> declaração, arrow functions, escopo
+04-arrays-e-strings       -> manipulação de listas e textos
+05-objetos                -> objetos, desestruturação, Map/Set
+06-orientacao-a-objetos   -> classes, herança, encapsulamento
+07-assincrono             -> callbacks, Promises, async/await, timers
+08-node-e-modulos         -> rodando JS fora do navegador, módulos
+09-javascript-no-navegador-> DOM, eventos, HTML + JS juntos
+10-recursos-avancados     -> datas, regex, geradores, operadores modernos
+
+A pasta "exercicios" contém desafios práticos para você testar o que
+aprendeu em cada tema. Tente resolver sem olhar os exemplos primeiro!
+
+DICAS DE ESTUDO
+--------------------------------------------------
+- Não tente decorar nada. Entenda a lógica e volte aqui sempre que
+  precisar relembrar uma sintaxe.
+- Leia os comentários ANTES do código, eles explicam o "porquê".
+- Modifique os exemplos, quebre o código de propósito e veja os erros
+  que o JavaScript mostra — é a melhor forma de aprender.
+- Use este projeto como uma "cola" de consulta rápida no seu dia a dia.
+
+Bons estudos!
