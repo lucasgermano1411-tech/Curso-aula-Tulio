@@ -10,10 +10,10 @@
 console.log("--- Criação e acesso ---");
 
 const numeros = [10, 20, 30, 40, 50];
-console.log(numeros);
-console.log("primeiro:", numeros[0]);
-console.log("último:", numeros[numeros.length - 1]);
-console.log("tamanho:", numeros.length);
+console.log(numeros);// [10, 20, 30, 40, 50]
+console.log("primeiro:", numeros[0]);// 10
+console.log("último:", numeros[numeros.length - 1]);// 50
+console.log("tamanho:", numeros.length);// 5  
 
 // ------------------------------------------------------------------
 // 2. ADICIONANDO E REMOVENDO ITENS
