@@ -1,0 +1,44 @@
+/*1. Métodos de transformação e consulta
+Método	O que faz	Exemplo
+map()	Cria novo array transformado	arr.map(x => x * 2)
+filter()	Filtra elementos	arr.filter(x => x > 10)
+reduce()	Acumula valores	arr.reduce((a,b) => a+b, 0)
+find()	Encontra o primeiro elemento	arr.find(x => x > 10)
+findIndex()	Encontra a posição	arr.findIndex(x => x > 10)
+some()	Verifica se algum atende	arr.some(x => x > 10)
+every()	Verifica se todos atendem	arr.every(x => x > 10)
+forEach()	Percorre cada elemento	arr.forEach(x => console.log(x))
+
+2. Métodos de organização
+Método	O que faz	Exemplo
+sort()	Ordena elementos	arr.sort((a,b) => a-b)
+reverse()	Inverte a ordem	arr.reverse()
+slice()	Copia parte do array	arr.slice(0, 2)
+splice()	Adiciona/remove elementos	arr.splice(1, 1)
+flat()	Achata arrays internos	arr.flat()
+concat()	Junta arrays	arr1.concat(arr2)
+
+3. Métodos de adicionar e remover
+Método	O que faz	Exemplo
+push()	Adiciona no final	arr.push(60)
+pop()	Remove do final	arr.pop()
+unshift()	Adiciona no início	arr.unshift(5)
+shift()	Remove do início	arr.shift()
+
+4. Métodos de pesquisa e conversão
+Método	O que faz	Exemplo
+includes()	Verifica se existe	arr.includes(20)
+indexOf()	Retorna posição	arr.indexOf(20)
+lastIndexOf()	Última posição encontrada	arr.lastIndexOf(20)
+join()	Transforma em texto	arr.join(", ")
+at()	Acessa posição	arr.at(-1)
+
+5. Propriedades e recursos complementares
+Recurso	O que faz	Exemplo
+length	Quantidade de elementos	arr.length
+Array.isArray()	Verifica se é array	Array.isArray(arr)
+Array.from()	Cria array a partir de iterável	Array.from("Lucas")
+Array.of()	Cria array com argumentos	Array.of(1, 2, 3)
+... Spread	Copia/espalha elementos	[...arr]
+JSON.stringify()	Converte em texto JSON	JSON.stringify(arr)
+JSON.parse()	Converte texto JSON em valor	JSON.parse(texto)*/
